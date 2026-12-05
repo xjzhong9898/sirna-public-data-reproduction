@@ -1,0 +1,172 @@
+{
+  "cytosol": {
+    "siGFP-1": {
+      "0.3": {
+        "n_experiments": 9,
+        "n_test_cells": 119,
+        "macro_MAE_model": 0.17788211666363438,
+        "macro_MAE_baseline": 0.2021068880326401,
+        "mean_MAE_improvement": 0.024224771369005717,
+        "improvement_CI95_bootstrap_experiments": [
+          0.0027209134939902803,
+          0.047890605413085985
+        ],
+        "excluded_folds": []
+      },
+      "0.75": {
+        "n_experiments": 9,
+        "n_test_cells": 82,
+        "macro_MAE_model": 0.1417320568428837,
+        "macro_MAE_baseline": 0.1501828450208043,
+        "mean_MAE_improvement": 0.008450788177920568,
+        "improvement_CI95_bootstrap_experiments": [
+          -0.005161511224661657,
+          0.021646496232174982
+        ],
+        "excluded_folds": []
+      }
+    },
+    "siGFP-2": {
+      "0.3": {
+        "n_experiments": 6,
+        "n_test_cells": 117,
+        "macro_MAE_model": 0.2365967695712865,
+        "macro_MAE_baseline": 0.29630443130812334,
+        "mean_MAE_improvement": 0.05970766173683686,
+        "improvement_CI95_bootstrap_experiments": [
+          0.014470490870019967,
+          0.09777573589521964
+        ],
+        "excluded_folds": []
+      },
+      "0.75": {
+        "n_experiments": 6,
+        "n_test_cells": 92,
+        "macro_MAE_model": 0.24239928855645165,
+        "macro_MAE_baseline": 0.2889980833784718,
+        "mean_MAE_improvement": 0.04659879482202014,
+        "improvement_CI95_bootstrap_experiments": [
+          0.009963376241445429,
+          0.07421586212141247
+        ],
+        "excluded_folds": []
+      }
+    }
+  },
+  "rnaseq": {
+    "gene_count": 11104,
+    "target_gene": "ENSMUSG00000026621",
+    "contrasts": [
+      {
+        "chemistry": "Parent",
+        "dose_mgkg": 0.4,
+        "group": "Parent_0p4",
+        "n_treated": 2,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -0.14085084327421463,
+        "target_padj": 0.964138202427576,
+        "target_relative_expression_model_percent": 90.6984094962049,
+        "non_target_DEG": 21,
+        "non_target_up": 5,
+        "non_target_down": 16,
+        "median_absolute_non_target_log2FC": 0.2696970066166889,
+        "genes_with_valid_padj": 11093
+      },
+      {
+        "chemistry": "Parent",
+        "dose_mgkg": 2.0,
+        "group": "Parent_2p0",
+        "n_treated": 2,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -1.5241228891678176,
+        "target_padj": 2.5997259268078363e-10,
+        "target_relative_expression_model_percent": 34.76908752599188,
+        "non_target_DEG": 84,
+        "non_target_up": 32,
+        "non_target_down": 52,
+        "median_absolute_non_target_log2FC": 0.3049478836299431,
+        "genes_with_valid_padj": 11093
+      },
+      {
+        "chemistry": "Parent",
+        "dose_mgkg": 10.0,
+        "group": "Parent_10p0",
+        "n_treated": 4,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -3.1244707399920215,
+        "target_padj": 6.732731652342068e-69,
+        "target_relative_expression_model_percent": 11.466756406404837,
+        "non_target_DEG": 319,
+        "non_target_up": 131,
+        "non_target_down": 188,
+        "median_absolute_non_target_log2FC": 0.30473956469174757,
+        "genes_with_valid_padj": 11093
+      },
+      {
+        "chemistry": "iBu",
+        "dose_mgkg": 0.4,
+        "group": "iBu_0p4",
+        "n_treated": 2,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -0.2754070058725196,
+        "target_padj": 0.7916871528369888,
+        "target_relative_expression_model_percent": 82.62171970300389,
+        "non_target_DEG": 28,
+        "non_target_up": 17,
+        "non_target_down": 11,
+        "median_absolute_non_target_log2FC": 0.2722949768840758,
+        "genes_with_valid_padj": 11093
+      },
+      {
+        "chemistry": "iBu",
+        "dose_mgkg": 2.0,
+        "group": "iBu_2p0",
+        "n_treated": 2,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -1.7916222326276394,
+        "target_padj": 1.7363338979856146e-14,
+        "target_relative_expression_model_percent": 28.884707037698416,
+        "non_target_DEG": 48,
+        "non_target_up": 28,
+        "non_target_down": 20,
+        "median_absolute_non_target_log2FC": 0.2850359913946288,
+        "genes_with_valid_padj": 11093
+      },
+      {
+        "chemistry": "iBu",
+        "dose_mgkg": 10.0,
+        "group": "iBu_10p0",
+        "n_treated": 4,
+        "n_control": 4,
+        "target_gene": "ENSMUSG00000026621",
+        "target_symbol": "Marc1",
+        "target_log2FC": -2.976580853072279,
+        "target_padj": 2.1509195884081657e-62,
+        "target_relative_expression_model_percent": 12.704567315726468,
+        "non_target_DEG": 13,
+        "non_target_up": 6,
+        "non_target_down": 7,
+        "median_absolute_non_target_log2FC": 0.21402482707153492,
+        "genes_with_valid_padj": 11093
+      }
+    ],
+    "direct_target": {
+      "baseMean": 498.3533795319774,
+      "log2FoldChange": 0.14788988691974292,
+      "lfcSE": 0.18291660112685834,
+      "stat": 0.808509922055553,
+      "pvalue": 0.4187970965687481,
+      "padj": 0.8408598632085925
+    }
+  }
+}

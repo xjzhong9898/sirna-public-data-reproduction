@@ -1,0 +1,203 @@
+{
+  "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285764",
+  "files": [
+    {
+      "path": "quant/GSM8708470_243384.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708470/suppl/GSM8708470_243384.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1516686,
+      "sha256": "f0254915b75725c0eaaf4c7e8189a28413b357f5b1fd97277381fcbf3d5eebf2"
+    },
+    {
+      "path": "quant/GSM8708471_243330.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708471/suppl/GSM8708471_243330.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1512695,
+      "sha256": "a8672906c719c9cfb3ea468d3f1d9d2232587009372ba147660ba40efebe91ff"
+    },
+    {
+      "path": "quant/GSM8708472_243311.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708472/suppl/GSM8708472_243311.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1555034,
+      "sha256": "0749d6bfb8d1e65e51263679e22f2d2a8a49f585ea32cf1a2e5acb2da7af97b9"
+    },
+    {
+      "path": "quant/GSM8708473_243297.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708473/suppl/GSM8708473_243297.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1517461,
+      "sha256": "bb5502ac0455a3220587542989a773bb529d1f9a78333ed0cdbc10f605ee4bb3"
+    },
+    {
+      "path": "quant/GSM8708474_243342.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708474/suppl/GSM8708474_243342.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1521039,
+      "sha256": "a59eb83b470c47271fcd27771b90956a5f39bdf29ec632327ba0b47cea3f0857"
+    },
+    {
+      "path": "quant/GSM8708475_243318.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708475/suppl/GSM8708475_243318.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1529220,
+      "sha256": "fd9078889d9a8c4855805c8a4759d4fa72613caebeb89af3359b487485b81d21"
+    },
+    {
+      "path": "quant/GSM8708476_243344.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708476/suppl/GSM8708476_243344.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1524765,
+      "sha256": "5460049b42907d80ed29e78d21e0c52db4b36bfc5bc9e7a29b014fd8909d7481"
+    },
+    {
+      "path": "quant/GSM8708477_243302.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708477/suppl/GSM8708477_243302.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1524237,
+      "sha256": "46ac90b64f500c72b3c218cba751cc51492682b04412cb27c2aaacb52ce9edde"
+    },
+    {
+      "path": "quant/GSM8708478_243377.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708478/suppl/GSM8708478_243377.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1539649,
+      "sha256": "37e0cc81e1952780a2f55f495ba42631418c7e0328cf5b2d40669ebedc5034d4"
+    },
+    {
+      "path": "quant/GSM8708479_243325.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708479/suppl/GSM8708479_243325.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1514717,
+      "sha256": "aa19c5d391e992645d5598a489a4e7bdb167df7204dab20f6b12bd634072d9c4"
+    },
+    {
+      "path": "quant/GSM8708480_243347.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708480/suppl/GSM8708480_243347.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1531210,
+      "sha256": "04d9e972c0172ad9d9b4e1be3c336da74217bda81904d36cb29da9be622d6117"
+    },
+    {
+      "path": "quant/GSM8708481_243334.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708481/suppl/GSM8708481_243334.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1532760,
+      "sha256": "1cedf090351b9778e41912fdee8f93e573f5955add0c582f0f8e24c3140449e5"
+    },
+    {
+      "path": "quant/GSM8708482_243341.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708482/suppl/GSM8708482_243341.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1544664,
+      "sha256": "3d34cdf68e36daa1bbf2873922124a713e89839b7bf0dd099a1c2846518fa84e"
+    },
+    {
+      "path": "quant/GSM8708483_243315.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708483/suppl/GSM8708483_243315.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1546966,
+      "sha256": "7ac96c23442aa24f9e1f16304904b71b019a4989f5745c06725f48d47c4d0f4b"
+    },
+    {
+      "path": "quant/GSM8708484_243324.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708484/suppl/GSM8708484_243324.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1550653,
+      "sha256": "d250060ef5aa13a4c0eda8c46dc029221a50a95a4775c622a812284324fded82"
+    },
+    {
+      "path": "quant/GSM8708485_243333.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708485/suppl/GSM8708485_243333.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1522387,
+      "sha256": "4d47ecd90678889f43c0229156a8ea4e42ee4782d8c510b440241dd4f5cdc176"
+    },
+    {
+      "path": "quant/GSM8708486_243305.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708486/suppl/GSM8708486_243305.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1520261,
+      "sha256": "c8d9f6c0f644e69a23e0e4145502f8341602d5c21f4c1451125c68a18ffdde39"
+    },
+    {
+      "path": "quant/GSM8708487_243362.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708487/suppl/GSM8708487_243362.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1546428,
+      "sha256": "6101a6e5af440f03fe5878eec22c0cd382d45f07bcc320f0fe6b5bcc275a5f5e"
+    },
+    {
+      "path": "quant/GSM8708488_243320.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708488/suppl/GSM8708488_243320.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1543222,
+      "sha256": "11414b8c7b894d3fefaa496cbeff2b2e296760185d6b066d78e9151f37d73e1a"
+    },
+    {
+      "path": "quant/GSM8708489_243338.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708489/suppl/GSM8708489_243338.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1540783,
+      "sha256": "276ac5b580936cbe5ccde3fae4116e38381347f86a5db927b29a62ece80e9acf"
+    },
+    {
+      "path": "quant/GSM8708490_243375.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708490/suppl/GSM8708490_243375.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1546312,
+      "sha256": "95affce13d83682a04fce15001fa42de041d69746b6dff3a9cbe6000f06f47b6"
+    },
+    {
+      "path": "quant/GSM8708491_243353.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708491/suppl/GSM8708491_243353.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1551806,
+      "sha256": "a28866f434c412a94f72c19d70b9cb0eebaff1e1c24befd7eee91f75cfc3409f"
+    },
+    {
+      "path": "quant/GSM8708492_243349.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708492/suppl/GSM8708492_243349.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1549481,
+      "sha256": "3c3a8d7cd351544ef5ba7b19693e9958dca19a7e2e9e2476e6e15df7fcea3eae"
+    },
+    {
+      "path": "quant/GSM8708493_243373.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708493/suppl/GSM8708493_243373.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1527425,
+      "sha256": "ef85768506979c23b6af6f5c196042541d29b7d96c4cff5768782cd2ccb00499"
+    },
+    {
+      "path": "quant/GSM8708494_243360.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708494/suppl/GSM8708494_243360.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1525637,
+      "sha256": "5d14c42153f0b1bb16724756613a55de65408ff6db11e4c0698892f103c30ab7"
+    },
+    {
+      "path": "quant/GSM8708495_243314.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708495/suppl/GSM8708495_243314.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1510316,
+      "sha256": "09107a6b88d9f244019b3085e8712df0d3373d68332a645d47048cb0a2875b62"
+    },
+    {
+      "path": "quant/GSM8708496_243369.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708496/suppl/GSM8708496_243369.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1543884,
+      "sha256": "d59d06154703372a8125235d5c07c517424ec0678a5e19aa213b3e64eabdc2f2"
+    },
+    {
+      "path": "quant/GSM8708497_243379.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708497/suppl/GSM8708497_243379.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1521961,
+      "sha256": "a28caacd85230a5e3a96eeb291a7f08d1c801e6373293f0c0675cdfacf93c2c9"
+    },
+    {
+      "path": "quant/GSM8708498_243350.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708498/suppl/GSM8708498_243350.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1548413,
+      "sha256": "a6d3b2da7503b817307173d9f50025701c4d53d61f7aad88118836361193fb00"
+    },
+    {
+      "path": "quant/GSM8708499_243309.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708499/suppl/GSM8708499_243309.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1542652,
+      "sha256": "52911acd600f5f16e9c440517179661713aaa7dab1d6e3fbba437f3cfafe709f"
+    },
+    {
+      "path": "quant/GSM8708500_243356.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708500/suppl/GSM8708500_243356.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1554571,
+      "sha256": "536e795a75ee2df3f038ca82455a852ec04223295fc573bbc24fe15c5e592062"
+    },
+    {
+      "path": "quant/GSM8708501_243368.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "url": "https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM8708nnn/GSM8708501/suppl/GSM8708501_243368.mus-musculus.dedup.salmonDGE.quant.sf.gz",
+      "bytes": 1526691,
+      "sha256": "00246f48a79986d0164bcecadf604517a243ef1646def39b7ba703bcfff2a11e"
+    },
+    {
+      "path": "annotation/Mus_musculus.GRCm38.96.gtf.gz",
+      "url": "https://ftp.ensembl.org/pub/release-96/gtf/mus_musculus/Mus_musculus.GRCm38.96.gtf.gz",
+      "bytes": 30085756,
+      "sha256": "09536ecca02ab82a2510e952a8b4c4a4c5ea097f34b06a9effbf0385d59afb2e"
+    }
+  ]
+}

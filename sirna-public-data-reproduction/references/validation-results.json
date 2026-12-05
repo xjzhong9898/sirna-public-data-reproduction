@@ -1,0 +1,332 @@
+{
+  "release_date": "2026-12-05",
+  "status": "passed",
+  "offline_tests": 14,
+  "numeric_regression_checks": 64,
+  "real_data_examples_completed": 2,
+  "network_download_bytes": 34102,
+  "generated_figures_inspected": 4,
+  "scope": "Windows Python 3.12; full dependency directory reused; remote CI and fresh full installation not yet run",
+  "numeric_regression": [
+    {
+      "metric": "siGFP-1/0.3/macro_MAE_model",
+      "observed": 0.17788211666363438,
+      "expected": 0.17788211666363438
+    },
+    {
+      "metric": "siGFP-1/0.3/macro_MAE_baseline",
+      "observed": 0.2021068880326401,
+      "expected": 0.2021068880326401
+    },
+    {
+      "metric": "siGFP-1/0.3/mean_MAE_improvement",
+      "observed": 0.024224771369005717,
+      "expected": 0.024224771369005717
+    },
+    {
+      "metric": "siGFP-1/0.3/bootstrap_bound_0",
+      "observed": 0.0027209134939902803,
+      "expected": 0.0027209134939902803
+    },
+    {
+      "metric": "siGFP-1/0.3/bootstrap_bound_1",
+      "observed": 0.047890605413085985,
+      "expected": 0.047890605413085985
+    },
+    {
+      "metric": "siGFP-1/0.75/macro_MAE_model",
+      "observed": 0.1417320568428837,
+      "expected": 0.1417320568428837
+    },
+    {
+      "metric": "siGFP-1/0.75/macro_MAE_baseline",
+      "observed": 0.1501828450208043,
+      "expected": 0.1501828450208043
+    },
+    {
+      "metric": "siGFP-1/0.75/mean_MAE_improvement",
+      "observed": 0.008450788177920568,
+      "expected": 0.008450788177920568
+    },
+    {
+      "metric": "siGFP-1/0.75/bootstrap_bound_0",
+      "observed": -0.005161511224661657,
+      "expected": -0.005161511224661657
+    },
+    {
+      "metric": "siGFP-1/0.75/bootstrap_bound_1",
+      "observed": 0.021646496232174982,
+      "expected": 0.021646496232174982
+    },
+    {
+      "metric": "siGFP-2/0.3/macro_MAE_model",
+      "observed": 0.2365967695712865,
+      "expected": 0.2365967695712865
+    },
+    {
+      "metric": "siGFP-2/0.3/macro_MAE_baseline",
+      "observed": 0.29630443130812334,
+      "expected": 0.29630443130812334
+    },
+    {
+      "metric": "siGFP-2/0.3/mean_MAE_improvement",
+      "observed": 0.05970766173683686,
+      "expected": 0.05970766173683686
+    },
+    {
+      "metric": "siGFP-2/0.3/bootstrap_bound_0",
+      "observed": 0.014470490870019967,
+      "expected": 0.014470490870019967
+    },
+    {
+      "metric": "siGFP-2/0.3/bootstrap_bound_1",
+      "observed": 0.09777573589521964,
+      "expected": 0.09777573589521964
+    },
+    {
+      "metric": "siGFP-2/0.75/macro_MAE_model",
+      "observed": 0.24239928855645165,
+      "expected": 0.24239928855645165
+    },
+    {
+      "metric": "siGFP-2/0.75/macro_MAE_baseline",
+      "observed": 0.2889980833784718,
+      "expected": 0.2889980833784718
+    },
+    {
+      "metric": "siGFP-2/0.75/mean_MAE_improvement",
+      "observed": 0.04659879482202014,
+      "expected": 0.04659879482202014
+    },
+    {
+      "metric": "siGFP-2/0.75/bootstrap_bound_0",
+      "observed": 0.009963376241445429,
+      "expected": 0.009963376241445429
+    },
+    {
+      "metric": "siGFP-2/0.75/bootstrap_bound_1",
+      "observed": 0.07421586212141247,
+      "expected": 0.07421586212141247
+    },
+    {
+      "metric": "tested_gene_count",
+      "observed": 11104,
+      "expected": 11104
+    },
+    {
+      "metric": "Parent_0p4/non_target_DEG",
+      "observed": 21,
+      "expected": 21
+    },
+    {
+      "metric": "Parent_0p4/non_target_up",
+      "observed": 5,
+      "expected": 5
+    },
+    {
+      "metric": "Parent_0p4/non_target_down",
+      "observed": 16,
+      "expected": 16
+    },
+    {
+      "metric": "Parent_0p4/n_treated",
+      "observed": 2,
+      "expected": 2
+    },
+    {
+      "metric": "Parent_0p4/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "Parent_0p4/target_log2FC",
+      "observed": -0.14085084327421463,
+      "expected": -0.14085084327421463
+    },
+    {
+      "metric": "Parent_0p4/target_relative_expression_model_percent",
+      "observed": 90.6984094962049,
+      "expected": 90.6984094962049
+    },
+    {
+      "metric": "Parent_2p0/non_target_DEG",
+      "observed": 84,
+      "expected": 84
+    },
+    {
+      "metric": "Parent_2p0/non_target_up",
+      "observed": 32,
+      "expected": 32
+    },
+    {
+      "metric": "Parent_2p0/non_target_down",
+      "observed": 52,
+      "expected": 52
+    },
+    {
+      "metric": "Parent_2p0/n_treated",
+      "observed": 2,
+      "expected": 2
+    },
+    {
+      "metric": "Parent_2p0/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "Parent_2p0/target_log2FC",
+      "observed": -1.5241228891678176,
+      "expected": -1.5241228891678176
+    },
+    {
+      "metric": "Parent_2p0/target_relative_expression_model_percent",
+      "observed": 34.76908752599188,
+      "expected": 34.76908752599188
+    },
+    {
+      "metric": "Parent_10p0/non_target_DEG",
+      "observed": 319,
+      "expected": 319
+    },
+    {
+      "metric": "Parent_10p0/non_target_up",
+      "observed": 131,
+      "expected": 131
+    },
+    {
+      "metric": "Parent_10p0/non_target_down",
+      "observed": 188,
+      "expected": 188
+    },
+    {
+      "metric": "Parent_10p0/n_treated",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "Parent_10p0/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "Parent_10p0/target_log2FC",
+      "observed": -3.1244707399920215,
+      "expected": -3.1244707399920215
+    },
+    {
+      "metric": "Parent_10p0/target_relative_expression_model_percent",
+      "observed": 11.466756406404837,
+      "expected": 11.466756406404837
+    },
+    {
+      "metric": "iBu_0p4/non_target_DEG",
+      "observed": 28,
+      "expected": 28
+    },
+    {
+      "metric": "iBu_0p4/non_target_up",
+      "observed": 17,
+      "expected": 17
+    },
+    {
+      "metric": "iBu_0p4/non_target_down",
+      "observed": 11,
+      "expected": 11
+    },
+    {
+      "metric": "iBu_0p4/n_treated",
+      "observed": 2,
+      "expected": 2
+    },
+    {
+      "metric": "iBu_0p4/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "iBu_0p4/target_log2FC",
+      "observed": -0.2754070058725196,
+      "expected": -0.2754070058725196
+    },
+    {
+      "metric": "iBu_0p4/target_relative_expression_model_percent",
+      "observed": 82.62171970300389,
+      "expected": 82.62171970300389
+    },
+    {
+      "metric": "iBu_2p0/non_target_DEG",
+      "observed": 48,
+      "expected": 48
+    },
+    {
+      "metric": "iBu_2p0/non_target_up",
+      "observed": 28,
+      "expected": 28
+    },
+    {
+      "metric": "iBu_2p0/non_target_down",
+      "observed": 20,
+      "expected": 20
+    },
+    {
+      "metric": "iBu_2p0/n_treated",
+      "observed": 2,
+      "expected": 2
+    },
+    {
+      "metric": "iBu_2p0/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "iBu_2p0/target_log2FC",
+      "observed": -1.7916222326276394,
+      "expected": -1.7916222326276394
+    },
+    {
+      "metric": "iBu_2p0/target_relative_expression_model_percent",
+      "observed": 28.884707037698416,
+      "expected": 28.884707037698416
+    },
+    {
+      "metric": "iBu_10p0/non_target_DEG",
+      "observed": 13,
+      "expected": 13
+    },
+    {
+      "metric": "iBu_10p0/non_target_up",
+      "observed": 6,
+      "expected": 6
+    },
+    {
+      "metric": "iBu_10p0/non_target_down",
+      "observed": 7,
+      "expected": 7
+    },
+    {
+      "metric": "iBu_10p0/n_treated",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "iBu_10p0/n_control",
+      "observed": 4,
+      "expected": 4
+    },
+    {
+      "metric": "iBu_10p0/target_log2FC",
+      "observed": -2.976580853072279,
+      "expected": -2.976580853072279
+    },
+    {
+      "metric": "iBu_10p0/target_relative_expression_model_percent",
+      "observed": 12.704567315726468,
+      "expected": 12.704567315726468
+    },
+    {
+      "metric": "direct_target_log2FC",
+      "observed": 0.14788988691974292,
+      "expected": 0.14788988691974292
+    }
+  ]
+}

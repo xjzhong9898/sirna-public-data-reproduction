@@ -1,0 +1,55 @@
+{
+  "source": "https://github.com/WittrupLab/CytosolQuant",
+  "revision": "4655a1f902d80709780f0279c1ae8d560bc58d5c",
+  "files": [
+    {
+      "path": "data/200928NonNorm/siLuc.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/data/200928NonNorm/siLuc.mat",
+      "bytes": 4735088,
+      "sha256": "d64a73c7bdae9157dd44d9927653ff8a39db3b09643886cd64d54bcc5e37ce74",
+      "git_blob_sha1": "15a6f3570d81ef9488696135951aeefb1d847d17"
+    },
+    {
+      "path": "data/200928NonNorm/siGFP-1.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/data/200928NonNorm/siGFP-1.mat",
+      "bytes": 20172959,
+      "sha256": "d37c69e94ec9134cccab9e488306543e824072db6d9ccd1a58ad9e38ab3a03c1",
+      "git_blob_sha1": "107679dd31af834d9882a39b0c710f4b018f40cc"
+    },
+    {
+      "path": "code/siRNA/data/SIRNA_run_siGFP-1.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/code/siRNA/data/SIRNA_run_siGFP-1.mat",
+      "bytes": 57203,
+      "sha256": "94badf2868e99de73eb4525475d95dce5c28bc025806d1590bbfbcbd209a5fdf",
+      "git_blob_sha1": "e853bf66b5bd427c8915da0f7a18184384a3473b"
+    },
+    {
+      "path": "code/eGFP/datasiGFP-1norm.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/code/eGFP/datasiGFP-1norm.mat",
+      "bytes": 592473,
+      "sha256": "fd377d348840cb169bca9413e4bb5d942f6e72968cef75f24ca34c0809f3b577",
+      "git_blob_sha1": "1ccc35ab9c69658cd555d072722a99e5ea8f345d"
+    },
+    {
+      "path": "data/200928NonNorm/siGFP-2.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/data/200928NonNorm/siGFP-2.mat",
+      "bytes": 13789911,
+      "sha256": "59eab3731da90069520f0772631fe0307306676db2fd53596550761ffbc53590",
+      "git_blob_sha1": "553e93c6bae0a04cb81d94cdd5459f02e22d2f3c"
+    },
+    {
+      "path": "code/siRNA/data/SIRNA_run_siGFP-2.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/code/siRNA/data/SIRNA_run_siGFP-2.mat",
+      "bytes": 34102,
+      "sha256": "de8eee15ea67ddf2e4f66dacddbd841291da6fab53db17fdaa133ff1dacd6eb1",
+      "git_blob_sha1": "b87957e0538ce83bb994f056c711b9ebef1d0103"
+    },
+    {
+      "path": "code/eGFP/datasiGFP-2norm.mat",
+      "url": "https://raw.githubusercontent.com/WittrupLab/CytosolQuant/4655a1f902d80709780f0279c1ae8d560bc58d5c/code/eGFP/datasiGFP-2norm.mat",
+      "bytes": 414402,
+      "sha256": "c4d87f1a4d1cb7b19dc19ab7cdfe138a4f998f08bb047a6610836764643cb8be",
+      "git_blob_sha1": "31cf421dddac78b0e8966751912b10a04adb5155"
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "adapter": "cytosolquant",
+  "manifest": "manifests/cytosolquant.json",
+  "source": {
+    "doi": "10.1038/s41467-023-36752-1",
+    "repository": "https://github.com/WittrupLab/CytosolQuant",
+    "anchor_figure": "Hedlund et al. Fig. 5a,c,d (processed-data trends)",
+    "method_difference": "Single-endpoint top-fixed logistic fit; original shared Hill slope across time differs."
+  },
+  "seed": 20261204,
+  "control_file": "data/200928NonNorm/siLuc.mat",
+  "sequences": [
+    {
+      "name": "siGFP-1",
+      "color": "#3D7397",
+      "trace_file": "data/200928NonNorm/siGFP-1.mat",
+      "fit_file": "code/siRNA/data/SIRNA_run_siGFP-1.mat",
+      "compact_file": "code/eGFP/datasiGFP-1norm.mat"
+    },
+    {
+      "name": "siGFP-2",
+      "color": "#B97A4B",
+      "trace_file": "data/200928NonNorm/siGFP-2.mat",
+      "fit_file": "code/siRNA/data/SIRNA_run_siGFP-2.mat",
+      "compact_file": "code/eGFP/datasiGFP-2norm.mat"
+    }
+  ],
+  "frame_interval_minutes": 5,
+  "endpoint_hours": 10,
+  "pre_release_frames": 10,
+  "dose_bins": 5,
+  "quality_thresholds": [
+    0.3,
+    0.75
+  ],
+  "normalization": {
+    "release_frame_zero_based": 499,
+    "rolling_window": 11,
+    "hold_before": 470,
+    "hold_from": 559,
+    "missed_event_window": [
+      499,
+      510
+    ],
+    "missed_event_floor": 0.001
+  },
+  "cv": {
+    "min_test_cells": 3,
+    "min_train_cells": 20,
+    "min_train_experiments": 2,
+    "bootstrap_resamples": 2000
+  }
+}

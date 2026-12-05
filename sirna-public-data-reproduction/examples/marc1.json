@@ -1,0 +1,145 @@
+{
+  "adapter": "rnaseq",
+  "manifest": "manifests/marc1.json",
+  "samples": "samples/marc1.csv",
+  "source": {
+    "doi": "10.1093/nar/gkaf692",
+    "accession": "GSE285764",
+    "anchor_figure": "Nikan et al. Fig. 11A, highest dose (gene-level reconstruction)",
+    "method_difference": "Ensembl96 gene aggregation and PyDESeq2; complete original software settings are not supplied."
+  },
+  "seed": 20261204,
+  "input": {
+    "format": "salmon_3prime",
+    "annotation": "annotation/Mus_musculus.GRCm38.96.gtf.gz",
+    "strip_transcript_version": true,
+    "minimum_mapping_fraction": 0.98
+  },
+  "target": {
+    "gene_id": "ENSMUSG00000026621",
+    "symbol": "Marc1"
+  },
+  "filter": {
+    "min_count": 10,
+    "min_samples": 4
+  },
+  "design": "~group",
+  "n_cpus": 1,
+  "thresholds": {
+    "abs_log2fc": 1,
+    "raw_p": 0.01,
+    "fdr": 0.1
+  },
+  "contrasts": [
+    {
+      "name": "Parent_0p4_vs_PBS",
+      "numerator": "Parent_0p4",
+      "denominator": "PBS",
+      "chemistry": "Parent",
+      "dose_mgkg": 0.4
+    },
+    {
+      "name": "Parent_2p0_vs_PBS",
+      "numerator": "Parent_2p0",
+      "denominator": "PBS",
+      "chemistry": "Parent",
+      "dose_mgkg": 2.0
+    },
+    {
+      "name": "Parent_10p0_vs_PBS",
+      "numerator": "Parent_10p0",
+      "denominator": "PBS",
+      "chemistry": "Parent",
+      "dose_mgkg": 10.0
+    },
+    {
+      "name": "iBu_0p4_vs_PBS",
+      "numerator": "iBu_0p4",
+      "denominator": "PBS",
+      "chemistry": "iBu",
+      "dose_mgkg": 0.4
+    },
+    {
+      "name": "iBu_2p0_vs_PBS",
+      "numerator": "iBu_2p0",
+      "denominator": "PBS",
+      "chemistry": "iBu",
+      "dose_mgkg": 2.0
+    },
+    {
+      "name": "iBu_10p0_vs_PBS",
+      "numerator": "iBu_10p0",
+      "denominator": "PBS",
+      "chemistry": "iBu",
+      "dose_mgkg": 10.0
+    }
+  ],
+  "comparison": {
+    "reference_group": "PBS",
+    "parent_group": "Parent_10p0",
+    "modified_group": "iBu_10p0",
+    "reference_label": "PBS",
+    "parent_label": "Parent",
+    "modified_label": "iBu",
+    "parent_contrast": "Parent_10p0_vs_PBS",
+    "modified_contrast": "iBu_10p0_vs_PBS"
+  },
+  "sensitivity": {
+    "fdr": [
+      0.01,
+      0.05,
+      0.1
+    ],
+    "abs_log2fc": [
+      0.5,
+      1.0,
+      1.5
+    ]
+  },
+  "reference_groups": [
+    {
+      "label": "A",
+      "codes": [
+        "A"
+      ]
+    },
+    {
+      "label": "T",
+      "codes": [
+        "T"
+      ]
+    },
+    {
+      "label": "A+T",
+      "codes": [
+        "A",
+        "T"
+      ]
+    }
+  ],
+  "treated_subgroups": [
+    {
+      "label": "Parent F",
+      "codes": [
+        "F"
+      ]
+    },
+    {
+      "label": "Parent Y",
+      "codes": [
+        "Y"
+      ]
+    },
+    {
+      "label": "iBu J",
+      "codes": [
+        "J"
+      ]
+    }
+  ],
+  "colors": {
+    "PBS": "#8D969D",
+    "Parent": "#407395",
+    "iBu": "#B8794A"
+  }
+}

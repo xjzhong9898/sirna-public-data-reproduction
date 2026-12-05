@@ -1,0 +1,4 @@
+interface:
+  display_name: "siRNA Public Data Reproduction"
+  short_description: "Reproduce siRNA dose-response and RNA-seq studies"
+  default_prompt: "Use $sirna-public-data-reproduction to audit public inputs, reproduce an anchor result, and add a prespecified exploratory analysis."
